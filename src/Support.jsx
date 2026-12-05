@@ -3,6 +3,7 @@ import onshapePhoto from './assets/onshape-logo-RGB_KO_gr.svg';
 import sendCutPhoto from './assets/sendcutsend-logo-white.svg';
 import repeatRoboticsPhoto from './assets/repeatRobotics.webp';
 import onlineMetalsPhoto from './assets/online_metals.png';
+import frcTeesPhoto from './assets/frctees-on-dark.svg';
 
 // ── Scanlines ─────────────────────────────────────────────────────────────────
 function Scanlines() {
@@ -509,6 +510,7 @@ const SPONSORS = [
   { name: "SendCutSend",    href: "https://www.sendcutsend.com",      logo: sendCutPhoto,        logoHeight: 50 },
   { name: "RepeatRobotics", href: "https://www.repeat-robotics.com",  logo: repeatRoboticsPhoto, logoHeight: 60 },
   { name: "OnlineMetals",   href: "https://www.onlinemetals.com/",    logo: onlineMetalsPhoto,   logoHeight: 100 },
+  { name: "FRCtees",        href: "https://frctees.com/",             logo: frcTeesPhoto,   logoHeight: 80 },
 ];
 
 const CAMPAIGN_GOAL = 5000;
