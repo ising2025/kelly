@@ -506,7 +506,7 @@ const BREAKDOWN = [
 
 // logoHeight evens out the different amounts of padding baked into each logo file
 const SPONSORS = [
-  { name: "Onshape",        href: "https://www.onshape.com",          logo: onshapePhoto,        logoHeight: 80 },
+  { name: "Onshape",        href: "https://www.onshape.com",          logo: onshapePhoto,        logoHeight: 110 },
   { name: "SendCutSend",    href: "https://www.sendcutsend.com",      logo: sendCutPhoto,        logoHeight: 50 },
   { name: "RepeatRobotics", href: "https://www.repeat-robotics.com",  logo: repeatRoboticsPhoto, logoHeight: 60 },
   { name: "OnlineMetals",   href: "https://www.onlinemetals.com/",    logo: onlineMetalsPhoto,   logoHeight: 100 },
